@@ -24,6 +24,7 @@ Follow `debug-log-collection`. Minimum:
 | firmware load failure, `qcom`, `remoteproc`, `hci_qca`, `ath1xk`, `adsp` | firmware / board support | `debug-kernel-layer` |
 | daemon crash, coredump, D-Bus error, bad config, AppArmor/snap denial | userspace | `debug-userspace-layer` |
 | Bluetooth | split kernel vs bluez | `debug-bluetooth` |
+| No sound, missing audio device, ALSA/PipeWire/WirePlumber | split kernel/ALSA/PipeWire | `debug-audio` |
 | Works on one kernel/package version, not another | regression | bisect versions (`apt list -a`, prior kernel in GRUB) |
 | Unknown | capture both sides at once | `debug-log-collection`, then re-triage |
 

@@ -9,6 +9,7 @@ Generic Linux debugging skills for Ubuntu on Qualcomm arm64, built for low token
 | `debug-kernel-layer` | Kernel / driver / DT / firmware | balanced -> strongest |
 | `debug-userspace-layer` | Daemons, D-Bus, strace, coredumps | balanced |
 | `debug-bluetooth` | Example kernel-vs-BlueZ split | balanced |
+| `debug-audio` | ALSA/ASoC, UCM, PipeWire, WirePlumber layer split | balanced |
 | `debug-report` | Root-cause write-up | fast/balanced |
 
 ## Install
